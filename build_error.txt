@@ -1,0 +1,49 @@
+﻿Processing uno (platform: atmelavr; board: uno; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/atmelavr/uno.html
+PLATFORM: Atmel AVR (5.3.0) > Arduino Uno
+HARDWARE: ATMEGA328P 16MHz, 2KB RAM, 31.50KB Flash
+DEBUG: Current (avr-stub) External (avr-stub, simavr)
+PACKAGES: 
+ - framework-arduino-avr @ 5.4.0 
+ - toolchain-atmelavr @ 1.70300.191015 (7.3.0)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Library Manager: Installing TM1637Display
+Warning! Could not find the package with 'TM1637Display' requirements
+Found 6 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Servo @ 1.3.0
+Building in release mode
+Compiling .pio\build\uno\src\main.cpp.o
+Compiling .pio\build\uno\lib24a\Servo\renesas\Servo.cpp.o
+Compiling .pio\build\uno\lib24a\Servo\sam\Servo.cpp.o
+Compiling .pio\build\uno\lib24a\Servo\samd\Servo.cpp.o
+Compiling .pio\build\uno\lib24a\Servo\stm32f4\Servo.cpp.o
+Compiling .pio\build\uno\lib24a\Servo\xmc\Servo.cpp.o
+C:\Users\user\.platformio\penv\Scripts\platformio.exe : src\main.cpp:3:10: fata
+l error: TM1637Display.h: No such file or directory
+位於 線路:1 字元:66
++ ... ects\SG90'; C:\Users\user\.platformio\penv\Scripts\platformio.exe run ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (src\main.cpp:3:...le or directory 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+***********************************************************************
+* Looking for TM1637Display.h dependency? Check our library registry!
+*
+* CLI  > platformio lib search "header:TM1637Display.h"
+* Web  > https://registry.platformio.org/search?q=header:TM1637Display.h
+*
+***********************************************************************
+
+ #include <TM1637Display.h>
+          ^~~~~~~~~~~~~~~~~
+compilation terminated.
+*** [.pio\build\uno\src\main.cpp.o] Error 1
+========================== [FAILED] Took 1.15 seconds =========================
+=
